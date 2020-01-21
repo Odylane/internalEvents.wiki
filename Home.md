@@ -1,10 +1,10 @@
-**# InternalEvents**
+**InternalEvents**
 
 Cette application recense les évènements internes qui ont lieu entre 12h et 15h dédiés au personnel d'une entreprise.
 
-Les collaborateurs pourront assister à des évènements selon leurs centres d'intérêt (IA, parentalité, art, gestion des premiers secours), découvrir les évènements proposés et développer des compétences dans certains domaines.
+Les collaborateurs pourront assister à des évènements selon leurs centres d'intérêt (nouvelles technologies, parentalité, art) et développer des compétences dans certains domaines.
 
-Actuellement, certaines informations sont disponibles sur intranet dans différentes communautés SBC, l'application permettra de centraliser ce type d'informations.
+Actuellement, certaines informations sont disponibles sur intranet dans différentes communautés SBC, l'application permettra de centraliser tous les évènements proposés au sein de leur entreprise.
 
 Les principales fonctionnalités :
 
