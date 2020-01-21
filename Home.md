@@ -1,3 +1,5 @@
+**# InternalEvents**
+
 Cette application recense les évènements internes qui ont lieu entre 12h et 15h dédiés au personnel d'une entreprise.
 
 Les collaborateurs pourront assister à des évènements selon leurs centres d'intérêt (IA, parentalité, art, gestion des premiers secours), découvrir les évènements proposés et développer des compétences dans certains domaines.
